@@ -1,4 +1,4 @@
-<img src="images/datawiz.png" width="700" />
+<img src="images/reading-at-barnes-and-nobel.png" width="700" />
 
 ### Hi there 👋
 
